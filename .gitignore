@@ -1,0 +1,25 @@
+# Build outputs
+build/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.res
+*.log
+
+# Fetched dependencies and large sample assets (restored via scripts/fetch_deps.ps1)
+assets/salamander/
+third_party/sfizz/
+*.part
+*.tar.bz2
+*.zip
+
+# IDE / OS artifacts
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
